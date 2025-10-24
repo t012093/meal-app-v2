@@ -1,6 +1,5 @@
 export type MainStackParamList = {
-  One?: {};
-  Two: {
-    message: string;
-  };
+  Profile: undefined;
+  MealPlan: undefined;
+  Chat: undefined;
 };

@@ -5,6 +5,7 @@ import { ProfileForm } from "./profile/ProfileForm";
 import { MealPlanScreen } from "./screens/MealPlanScreen";
 import { ChatScreen } from "./screens/ChatScreen";
 import { BottomTabBar } from "./navigation/BottomTabBar";
+import { MainStackParamList } from "../NavigationParamList";
 
 const StackNavigator = stackNavigatorFactory();
 
@@ -22,11 +23,6 @@ export const MainStack = () => {
                             backgroundColor: "#65adf1",
                         },
                         headerShown: true,
-                    }}
-                    screenListeners={{
-                        focus: (e) => {
-                            setCurrentRoute(e.target?.split("-")[0] as keyof MainStackParamList);
-                        }
                     }}
                 >
                     <StackNavigator.Screen
